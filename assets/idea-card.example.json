@@ -1,0 +1,10 @@
+{
+  "name": "cron-explain",
+  "title": "Cron Explain",
+  "description": "Parses a cron expression and prints the next 10 run times in local time. Use when the user asks what a cron schedule means or when a job will next fire.",
+  "domain": "devops",
+  "kind": "explainer",
+  "tools": ["python"],
+  "example": "0 3 * * 1-5",
+  "output": "A table of the next 10 run times with weekday and timezone."
+}
